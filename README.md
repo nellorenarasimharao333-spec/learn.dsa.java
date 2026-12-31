@@ -7,6 +7,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0189-rotate-array) |
 ## Math
 |  |
@@ -21,10 +22,12 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0169-majority-element) |
 ## Sorting
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0169-majority-element) |
 ## Quicksort
 |  |
 | ------- |
@@ -33,4 +36,16 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
