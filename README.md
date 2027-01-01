@@ -11,6 +11,7 @@
 | [0169-majority-element](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0217-contains-duplicate) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0189-rotate-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,4 +59,8 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/0053-maximum-subarray) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/nellorenarasimharao333-spec/learn.dsa.java/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
